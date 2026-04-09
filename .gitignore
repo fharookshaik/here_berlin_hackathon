@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+berlin_hackathon_data/
+derived_data/
+HERE_Berlin Hackathon.pdf
+
+.DS_Store
