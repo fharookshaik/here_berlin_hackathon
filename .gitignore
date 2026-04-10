@@ -8,9 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+.ruff_cache
+
 
 berlin_hackathon_data/
 derived_data/
 HERE_Berlin Hackathon.pdf
+models/
 
 .DS_Store
